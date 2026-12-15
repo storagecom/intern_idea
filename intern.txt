@@ -1,0 +1,107 @@
+1. Student website – updated workflow
+The first page will be Signup/Login. Students will follow this exact sequence:
+1. Signup / Login
+   - Full name
+   - Email address
+   - Mobile number
+   - Email OTP verification
+2. Select Internship Domain
+   
+   Select the preferred technical or management domain.
+3. Select Internship Duration
+   - 1 month – ₹199
+   - 2 months – ₹299
+   - 3 months – ₹499
+4. Student Details Entry
+   - Full name
+   - College name
+   - Branch
+   - Email
+   - Mobile number
+   - Other required information
+   Previously entered details should appear automatically. Students can edit them.
+5. Review Details
+   
+   Display all information for final confirmation.
+6. Payment Page
+   
+   UPI, PhonePe, Google Pay and other supported payment options.
+7. Payment Confirmation
+   
+   Save verified transaction information in the database.
+8. Certificate Process
+   
+   After applicable internship completion requirements are met, generate and email the certificate within the promised 12-hour period.
+
+2. Separate admin website
+Separate admin login
+Admin website: admin.yourstartup.com
+
+You want a simple admin dashboard, not a complicated one.
+dribbble.com
+
+
+Admin login
+Only your specific authorized email address and password can access the admin website.
+- Authorized email ID
+- Password
+- Secure login
+- No student registration option
+- No public access
+I recommend adding two-factor authentication and rate limiting as additional security.
+Admin dashboard
+You only want to see essential information.
+Information	Display
+Student name	Yes
+Email	Yes
+College name	Yes
+Branch	Yes
+Internship domain	Yes
+Duration	Yes
+Registration date	Yes
+Payment status	Yes
+Transaction ID	Yes
+Search bar
+Admin can search using:
+- Student name
+- Email address
+- Payment transaction ID
+- Certificate / Intern ID
+Example:
+Admin – Student Records
+
+Narendra
+Data Analytics · 1 Month · Sasi Degree CollegePayment
+Paid
+
+
+Illustrative record, not actual student data.
+No unnecessary student activity or personal information needs to be displayed in the main dashboard.
+3. Updated technical structure
+Component	Technology
+Student website	HTML, CSS, JavaScript
+Admin website	Separate frontend
+Backend	Python Flask
+Database	Supabase PostgreSQL
+Student login	Email OTP
+Admin login	Authorized email + password
+Payment	Payment gateway
+Certificate	PDF generation
+QR verification	Separate public verification page
+Both websites will communicate with one secure backend and database, with different permissions.
+4. Next requirement: Student details
+I need to clarify one thing.
+
+When a student reaches the details entry page, besides name, college and branch, what other information do you want to collect?
+
+My suggestion is to collect only necessary information:
+- Full name
+- College name
+- Branch
+- Email
+- Mobile number
+- City
+- Graduation year
+We can avoid unnecessary personal details to keep registration simple.
+
+Do you want to include all these fields, or only name, college, branch, email and mobile number?
