@@ -105,3 +105,17 @@ My suggestion is to collect only necessary information:
 We can avoid unnecessary personal details to keep registration simple.
 
 Do you want to include all these fields, or only name, college, branch, email and mobile number?
+
+
+For example, when a student registers:
+1. Student enters name and email.
+2. Backend requests an OTP from Resend.
+3. Student enters OTP.
+4. Backend verifies OTP.
+5. Student details are saved in Supabase.
+6. Student selects internship and duration.
+7. Backend creates a Razorpay payment order.
+8. Student completes payment.
+9. Backend verifies payment through Razorpay.
+10. Database updates payment status to SUCCESS.
+11. Admin dashboard displays the student's details.
